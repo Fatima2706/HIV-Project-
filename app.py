@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,joblib,pandas as pd,streamlit as st
+import json,joblib,gzip,pandas as pd,streamlit as st
 from train import prepare
 ROOT=Path(__file__).resolve().parent
 st.set_page_config(page_title='HIV Risk Analytics')
