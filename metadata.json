@@ -1,0 +1,87 @@
+{
+  "selected": "Decision Tree",
+  "rows": 500000,
+  "train": 400000,
+  "test": 100000,
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "cv_f1": 0.12765684845900901,
+      "parameters": {
+        "model__C": 0.1
+      },
+      "accuracy": 0.5752,
+      "precision": 0.07233075874602453,
+      "recall": 0.6594863297431649,
+      "f1": 0.13036357680969538,
+      "auc": 0.6551357166935992,
+      "confusion": [
+        [
+          54336,
+          40836
+        ],
+        [
+          1644,
+          3184
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "cv_f1": 0.13180296823834622,
+      "parameters": {
+        "model__max_depth": 6,
+        "model__min_samples_leaf": 100
+      },
+      "accuracy": 0.58038,
+      "precision": 0.07415137614678899,
+      "recall": 0.6696354598177299,
+      "f1": 0.1335177996200545,
+      "auc": 0.662848194204773,
+      "confusion": [
+        [
+          54805,
+          40367
+        ],
+        [
+          1595,
+          3233
+        ]
+      ]
+    }
+  ],
+  "sklearn": "1.8.0",
+  "categories": {
+    "Country": [
+      "Brazil",
+      "India",
+      "Kenya",
+      "Nigeria",
+      "South Africa",
+      "Thailand",
+      "Uganda",
+      "Ukraine",
+      "United States"
+    ],
+    "Income_Group": [
+      "High",
+      "Low",
+      "Lower-middle",
+      "Upper-middle"
+    ],
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Education_Level": [
+      "None",
+      "Primary",
+      "Secondary",
+      "Tertiary"
+    ]
+  },
+  "outcomes": {
+    "0": 475858,
+    "1": 24142
+  }
+}
